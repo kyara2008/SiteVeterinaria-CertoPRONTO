@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clínica Veterinária Patinhas Felizes</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Firebase (compat) SDKs necessários para o exemplo.
+       Você pode trocar pela versão modular se preferir — mantenha o mesmo local para o firebaseConfig no script.js -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Patinhas Felizes</h1>
+      <nav class="nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#agendamento">Agendar</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Cuidados amorosos para seu melhor amigo</h2>
+        <p>Atendimento clínico, vacinação, emergência e hospedagem com carinho.</p>
+        <a class="btn" href="#agendamento">Agendar Consulta</a>
+      </div>
+    </section>
+
+    <section id="servicos" class="container cards">
+      <article class="card">
+        <h3>Consultas gerais</h3>
+        <p>Diagnóstico, acompanhamento e orientações para prevenção.</p>
+      </article>
+      <article class="card">
+        <h3>Vacinação</h3>
+        <p>Plano de vacinas para filhotes e adultos.</p>
+      </article>
+      <article class="card">
+        <h3>Emergência 24h</h3>
+        <p>Equipe pronta para atendimentos urgentes.</p>
+      </article>
+    </section>
+
+    <section id="agendamento" class="container form-section">
+      <h2>Agende uma consulta</h2>
+      <form id="appointmentForm" class="form">
+        <div class="field">
+          <label for="ownerName">Seu nome</label>
+          <input id="ownerName" name="ownerName" type="text" required />
+        </div>
+        <div class="field">
+          <label for="phone">Telefone</label>
+          <input id="phone" name="phone" type="tel" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" />
+        </div>
+        <div class="field">
+          <label for="petName">Nome do pet</label>
+          <input id="petName" name="petName" type="text" required />
+        </div>
+        <div class="field">
+          <label for="petType">Tipo de pet</label>
+          <select id="petType" name="petType">
+            <option>Cachorro</option>
+            <option>Gato</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Data preferida</label>
+          <input id="date" name="date" type="date" required />
+        </div>
+        <div class="field">
+          <label for="service">Serviço</label>
+          <select id="service" name="service">
+            <option>Consulta</option>
+            <option>Vacinação</option>
+            <option>Emergência</option>
+            <option>Hospedagem</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn">Enviar Agendamento</button>
+        </div>
+
+        <div id="formMessage" class="form-message" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="contato" class="container contact">
+      <h2>Contato</h2>
+      <p>Endereço: Rua Exemplo, 123 — Bairro Pet | Tel: (00) 0000-0000</p>
+      <p>Horário: Segunda — Sábado • 08:00 — 18:00</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Clínica Veterinária Patinhas Felizes</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
